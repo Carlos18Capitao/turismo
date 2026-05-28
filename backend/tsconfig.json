@@ -1,0 +1,21 @@
+{
+  "extends": "@adonisjs/tsconfig/tsconfig.app.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "paths": {
+      "#controllers/*": ["./app/controllers/*"],
+      "#exceptions/*": ["./app/exceptions/*"],
+      "#models/*": ["./app/models/*"],
+      "#middleware/*": ["./app/middleware/*"],
+      "#validators/*": ["./app/validators/*"],
+      "#services/*": ["./app/services/*"],
+      "#database/*": ["./database/*"],
+      "#start/*": ["./start/*"],
+      "#config/*": ["./config/*"],
+      "#tests/*": ["./tests/*"]
+    },
+    "rootDir": "./",
+    "outDir": "./build"
+  }
+}

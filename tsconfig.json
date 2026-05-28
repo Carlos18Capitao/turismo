@@ -1,0 +1,29 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" },
+    { "path": "./backend/tsconfig.json" }
+  ],
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "#controllers/*": ["./backend/app/controllers/*"],
+      "#models/*": ["./backend/app/models/*"],
+      "#middleware/*": ["./backend/app/middleware/*"],
+      "#start/*": ["./backend/start/*"],
+      "#exceptions/*": ["./backend/app/exceptions/*"],
+      "#config/*": ["./backend/config/*"],
+      "#database/*": ["./backend/database/*"],
+      "#tests/*": ["./backend/tests/*"]
+    },
+    "noImplicitAny": false,
+    "noUnusedParameters": false,
+    "skipLibCheck": true,
+    "allowJs": true,
+    "noUnusedLocals": false,
+    "strictNullChecks": false
+  }
+}
